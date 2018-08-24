@@ -9,22 +9,20 @@
 
 ## Sumário
 
-1. [Introdução](https://github.com/herbertcordeiro/helpdesk/wiki/_new#1-introdu%C3%A7%C3%A3o)
-2. [Descrição do Projeto](https://github.com/herbertcordeiro/helpdesk/wiki/_new#2-descri%C3%A7%C3%A3o-do-projeto-1)
-3. [Justificativa](https://github.com/herbertcordeiro/helpdesk/wiki/_new#3-justificativa-1)
-4. [Objetivo do Projeto](https://github.com/herbertcordeiro/helpdesk/wiki/_new#4-objetivo-do-projeto-1)
-5. [Produto do Projeto](https://github.com/herbertcordeiro/helpdesk/wiki/_new#5-produto-do-projeto-1)
-6. [Premissa](https://github.com/herbertcordeiro/helpdesk/wiki/_new#6-premissa)
-7. [Restrição](https://github.com/herbertcordeiro/helpdesk/wiki/_new#7-restri%C3%A7%C3%A3o)
-8. [Riscos Iniciais](https://github.com/herbertcordeiro/helpdesk/wiki/_new#8-riscos-iniciais)
-9. [Cronograma e Marcos](https://github.com/herbertcordeiro/helpdesk/wiki/_new#9-cronograma-e-marcos)
-10. [Custo estimado](https://github.com/herbertcordeiro/helpdesk/wiki/_new#10-custo-estimado)
-11. [Stakeholders](https://github.com/herbertcordeiro/helpdesk/wiki/_new#11-stakeholders)
-* 11.1 [Cliente](https://github.com/herbertcordeiro/helpdesk/wiki/_new#111-cliente)
+1. [Introdução](https://github.com/herbertcordeiro/helpdesk/wiki/Termo-de-Abertura-do-Projeto-(TAP)#1-introdu%C3%A7%C3%A3o)
+2. [Descrição do Projeto](https://github.com/herbertcordeiro/helpdesk/wiki/Termo-de-Abertura-do-Projeto-(TAP)#2-descri%C3%A7%C3%A3o-do-projeto)
+3. [Justificativa](https://github.com/herbertcordeiro/helpdesk/wiki/Termo-de-Abertura-do-Projeto-(TAP)#3-justificativa)
+4. [Objetivo do Projeto](https://github.com/herbertcordeiro/helpdesk/wiki/Termo-de-Abertura-do-Projeto-(TAP)#4-objetivo-do-projeto)
+5. [Produto do Projeto](https://github.com/herbertcordeiro/helpdesk/wiki/Termo-de-Abertura-do-Projeto-(TAP)#5-produto-do-projeto)
+6. [Premissa](https://github.com/herbertcordeiro/helpdesk/wiki/Termo-de-Abertura-do-Projeto-(TAP)#6-premissa)
+7. [Restrição](https://github.com/herbertcordeiro/helpdesk/wiki/Termo-de-Abertura-do-Projeto-(TAP)#7-restri%C3%A7%C3%A3o)
+8. [Riscos Iniciais](https://github.com/herbertcordeiro/helpdesk/wiki/Termo-de-Abertura-do-Projeto-(TAP)#8-riscos-iniciais)
+9. [Cronograma e Marcos](https://github.com/herbertcordeiro/helpdesk/wiki/Termo-de-Abertura-do-Projeto-(TAP)#9-cronograma-e-marcos)
+10. [Custo estimado](https://github.com/herbertcordeiro/helpdesk/wiki/Termo-de-Abertura-do-Projeto-(TAP)#10-custo-estimado)
+11. [Stakeholders](https://github.com/herbertcordeiro/helpdesk/wiki/Termo-de-Abertura-do-Projeto-(TAP)#11-stakeholders)
+* 11.1 [Cliente](https://github.com/herbertcordeiro/helpdesk/wiki/Termo-de-Abertura-do-Projeto-(TAP)#111-cliente)
 * 11.2 [Equipe de gerência](https://github.com/herbertcordeiro/helpdesk/wiki/_new#112-equipe-de-ger%C3%AAncia)
-* 11.3 [Equipe de Desenvolvimento](https://github.com/herbertcordeiro/helpdesk/wiki/_new#113-equipe-de-desenvolvimento)
-
-
+* 11.3 [Equipe de Desenvolvimento](https://github.com/herbertcordeiro/helpdesk/wiki/Termo-de-Abertura-do-Projeto-(TAP)#113-equipe-de-desenvolvimento)
 
 # 1. Introdução
 
