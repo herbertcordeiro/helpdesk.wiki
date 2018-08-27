@@ -90,14 +90,14 @@ Proporcionar aos clientes um atendimento de qualidade, com uma diminuição no t
 | Descrição | Und. Medida | Quantidade | Custo Und. (R$) | Subtotal |
 | --- | --- | --- | --- | --- |
 | **Serviços** | | | | |
-| Internet 10 Mbps | Mês | 3 | R$ 115,00 | R$ 345,00 |
-| Hospedagem da aplicação | Ano | 1 | R$ 50,00 | R$ 50,00 |
-| Cursos Udemy | Horas | 20 | R$ 20,00 | R$ 400,00 |
+| Internet 10 Mbps | Mês | 3 | R$115,00 | R$345,00 |
+| Hospedagem da aplicação | Ano | 1 | R$50,00 | R$50,00 |
+| Cursos Udemy | Horas | 20 | R$20,00 | R$400,00 |
 | **Recurso Humano** | | | | |
-| Membros da Equipe | Pessoas | 5 | R$ 5.787,20 | R$ 28.936,00 |
-| | | | Total de Aquisições | R$ 29.731,00 |
-| | | | Reserva (10%) | R$ 2.973,10 |
-| | | | **Total **| R$ 32.704,10 |
+| Membros da Equipe | Pessoas | 5 | R$5.787,20 | R$28.936,00 |
+| | | | Total de Aquisições | R$29.731,00 |
+| | | | Reserva (10%) | R$2.973,10 |
+| | | | **Total**| R$32.704,10 |
 
 O custo do projeto envolve a soma dos custo de recursos humanos, que se referem às pessoas envolvidas no projeto e seu tempo gasto no mesmo.
 
